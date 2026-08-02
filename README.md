@@ -3,9 +3,6 @@
     <td>
       <img src="https://github-readme-stats-one-xi-25.vercel.app/api/top-langs/?username=mshnwq&hide=html,javascript,css,scss,cmake,makefile,vim,stata,processing,verilog,c,awk,jinja&layout=compact&show_icons=true&langs_count=10&theme=chartreuse-dark&border_color=76ff03&bg_color=000000"/>
     </td>
-    <td>
-      <img src="https://github-readme-stats-one-xi-25.vercel.app/api?username=mshnwq&count_private=true&show_icons=true&show=prs_merged&rank_icon=percentile&theme=chartreuse-dark&border_color=76ff03&bg_color=000000"/>
-    </td>
   </tr>
 </div>
 
